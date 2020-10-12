@@ -1,1 +1,1 @@
-<img src="https://lh3.googleusercontent.com/proxy/Ns9CHArFLsfHZgVBYzU5PUkqCdtLkBB_n6PegGqlq-3IdfJlKp50Kmv9MbubD4vmvLv9bvOsnl29_0dLPF0NSPxsC3cHDDHEN20K47GizDWgdwK-_G4xJXwH8XyiVVQNR-DxHBSyxeB-7g" width="240")Welcome to the amitjha11 wiki!
+![](![Python](https://lh3.googleusercontent.com/proxy/Ns9CHArFLsfHZgVBYzU5PUkqCdtLkBB_n6PegGqlq-3IdfJlKp50Kmv9MbubD4vmvLv9bvOsnl29_0dLPF0NSPxsC3cHDDHEN20K47GizDWgdwK-_G4xJXwH8XyiVVQNR-DxHBSyxeB-7g))
